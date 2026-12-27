@@ -161,7 +161,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 - **Reference Implementation**: [ultralab-scanners](https://github.com/ppcvote/ultralab-scanners)
 - **Live Scanner**: [ultralab.tw/en/probe](https://ultralab.tw/en/probe)
 - **Blog**: [ultralab.tw/en/blog](https://ultralab.tw/en/blog)
-- **Discord**: [discord.gg/ewS4rWXvWk](https://discord.gg/ewS4rWXvWk)
+- **Discord**: [discord.gg/VRH8Jk7KzU](https://discord.gg/VRH8Jk7KzU)
 
 ## License
 
